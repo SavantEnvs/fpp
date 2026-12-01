@@ -1,0 +1,2 @@
+GET /json/info HTTP/1.1
+
