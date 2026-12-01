@@ -1,0 +1,11 @@
+project: savantenvs/fpp
+target: fuzz_schedule
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_schedule/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_schedule
+    libfuzzer: true
+    timeout: 5
